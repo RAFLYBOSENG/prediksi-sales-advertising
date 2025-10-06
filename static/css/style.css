@@ -1,0 +1,81 @@
+/* Custom CSS untuk Advertising Sales Predictor */
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+    color: #333;
+    padding: 60px 0;
+}
+
+/* Card Styling */
+.card {
+    box-shadow: 0 4px 6px rgba(160, 196, 255, 0.15);
+    border: none;
+    border-radius: 15px;
+    background: #fffafc;
+}
+
+/* Form Control Styling */
+.form-control {
+    border-radius: 10px;
+    border: 2px solid #f3e7e9;
+    padding: 12px 15px;
+    background: #f9f9f9;
+    color: #333;
+}
+
+.form-control:focus {
+    border-color: #a8edea;
+    box-shadow: 0 0 0 0.2rem rgba(168, 237, 234, 0.25);
+}
+
+/* Button Styling */
+.btn-primary {
+    background: linear-gradient(135deg, #fcb69f 0%, #ffecd2 100%);
+    border: none;
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-weight: 600;
+    color: #333;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(252, 182, 159, 0.3);
+}
+
+/* Result Card */
+.result-card {
+    background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+    color: #333;
+}
+
+/* Contribution Item */
+.contribution-item {
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px 0;
+    color: #333;
+}
+
+/* Footer */
+.footer {
+    background-color: #b2bec3;
+    color: #333;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+/* Chart Container */
+.chart-container {
+    position: relative;
+    height: 300px;
+    margin: 20px 0;
+    background: #f1f2f6;
+    border-radius: 10px;
+}
+
+.chart-container canvas {
+    max-height: 300px;
+}
